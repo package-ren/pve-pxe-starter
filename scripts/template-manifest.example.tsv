@@ -1,0 +1,4 @@
+type	vmid	name	storage	path
+vm	9000	debian12-base	local-lvm	vzdump-qemu-9000.vma.zst
+ct	9100	ubuntu-base	local-lvm	vzdump-lxc-9100.tar.zst
+

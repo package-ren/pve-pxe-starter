@@ -1,0 +1,22 @@
+# 示例配置。请按实际环境修改网卡、网段、网关、DNS 和路径。
+interface=eth0
+bind-interfaces
+
+dhcp-range=192.168.50.100,192.168.50.200,255.255.255.0,12h
+dhcp-option=option:router,192.168.50.1
+dhcp-option=option:dns-server,192.168.50.1
+
+enable-tftp
+tftp-root=/srv/tftp
+
+# UEFI x86_64 客户端。
+dhcp-match=set:efi-x86_64,option:client-arch,7
+dhcp-boot=tag:efi-x86_64,ipxe.efi
+
+# 传统 BIOS 客户端。
+dhcp-boot=undionly.kpxe
+
+# 可选：iPXE 加载完成后，让它继续读取 HTTP 上的启动脚本。
+dhcp-match=set:ipxe,175
+dhcp-boot=tag:ipxe,http://192.168.50.10:8080/boot.ipxe
+

@@ -1,0 +1,23 @@
+{
+  "defaults": {
+    "keyboard": "en-us",
+    "country": "us",
+    "mailto": "ops@example.local",
+    "timezone": "UTC",
+    "root_password": "CHANGE_ME_LONG_RANDOM_PASSWORD",
+    "filesystem": "ext4",
+    "disk_list": ["sda"],
+    "network_source": "from-dhcp"
+  },
+  "hosts": {
+    "52:54:00:aa:bb:01": {
+      "fqdn": "pve01.example.local",
+      "disk_list": ["nvme0n1"]
+    },
+    "52:54:00:aa:bb:02": {
+      "fqdn": "pve02.example.local",
+      "disk_list": ["nvme0n1"]
+    }
+  }
+}
+

@@ -1,0 +1,20 @@
+[global]
+keyboard = "en-us"
+country = "us"
+fqdn = "pve01.example.local"
+mailto = "ops@example.local"
+timezone = "UTC"
+root-password = "CHANGE_ME_LONG_RANDOM_PASSWORD"
+reboot-on-error = false
+
+[network]
+source = "from-dhcp"
+
+[disk-setup]
+filesystem = "ext4"
+disk-list = ["sda"]
+
+[first-boot]
+source = "from-iso"
+ordering = "fully-up"
+
